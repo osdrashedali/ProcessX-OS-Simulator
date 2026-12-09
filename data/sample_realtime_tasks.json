@@ -1,0 +1,4 @@
+{
+  "schedulable_by_both": [{"pid": "T1", "burst": 1, "period": 4}, {"pid": "T2", "burst": 2, "period": 6}, {"pid": "T3", "burst": 3, "period": 12}],
+  "edf_ok_rms_misses":   [{"pid": "T1", "burst": 2, "period": 5}, {"pid": "T2", "burst": 4, "period": 7}]
+}
